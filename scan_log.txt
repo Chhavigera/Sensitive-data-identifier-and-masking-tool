@@ -1,0 +1,4 @@
+2025-11-19 10:55:29.352153 - No sensitive data found in Data/Sample.txt
+2025-11-19 11:20:30.304751 - Masked sensitive data in C:\Users\Amit\Downloads\Chhavi_Resume(!).pdf
+2025-11-19 11:27:31.462437 - Masked sensitive data in C:\Users\Amit\Downloads\sample-invoice.pdf
+2025-11-19 11:39:02.531560 - Masked sensitive data in C:\Users\Amit\Downloads\sample-invoice.pdf
